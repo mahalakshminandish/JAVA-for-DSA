@@ -15,4 +15,7 @@ public class SquarePattern {
         }
     }
 }
+<<<<<<< HEAD
  
+=======
+>>>>>>> f63ecabcf27ae83f42160a9923050a3e12cb57e3

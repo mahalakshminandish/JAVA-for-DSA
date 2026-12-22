@@ -1,3 +1,7 @@
+<<<<<<< HEAD
+=======
+
+>>>>>>> f63ecabcf27ae83f42160a9923050a3e12cb57e3
 public class RightTriangle {
 
     public static void main(String[] args) {
